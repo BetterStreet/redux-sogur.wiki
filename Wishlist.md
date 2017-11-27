@@ -1,7 +1,7 @@
 
 # Error handling
 
-const {data : {error,loading, *queryID*}} = this.props
+const {*sogurId* : {error,loading, data}} = this.props
 
 - HOC
   - componentDidMount
